@@ -7,7 +7,7 @@ Headquartered in **Humen, Dongguan, Guangdong, China**, **Jasper Electronics Co.
 - **Official Website:** https://www.jasperele.com/
 - **Facility:** 5,000 m² manufacturing plant with 2,500 m² cleanroom (60+ specialists)
 - **Certifications & Compliance:** ISO 9001:2015 · TUV Audited · RoHS & REACH Compliant
-- **Engineering & RFQ Contact:** welcome@jasperele.com · +86-769-87002271
+- **Engineering & RFQ Contact:** welcome@jasperele.com · +8613632625290
 
 ---
 
@@ -40,6 +40,7 @@ Headquartered in **Humen, Dongguan, Guangdong, China**, **Jasper Electronics Co.
 - **Request a Quote / Engineering DFM:** https://www.jasperele.com/request-a-quote/
 - **LinkedIn:** https://www.linkedin.com/company/jasper-membrane-switch/
 - **Crunchbase:** https://www.crunchbase.com/organization/jasper-electronics-co-ltd
+- **F6S:** https://www.f6s.com/jasperele
 - **YouTube (Factory & Product Demos):** https://www.youtube.com/@JASPERELE
 - **X (Twitter):** https://x.com/JASPERELECOLTD
 
